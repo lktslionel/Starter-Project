@@ -2,4 +2,16 @@
 
 [scripts]
 setup = "true"
+run_mode = "concurrent"
 run = "open index.html"
+
+
+[scripts.run.dev]
+command = "pnpm dev --port $CONDUCTOR_PORT"
+default = true
+icon = "play"
+
+
+[scripts.run.test]
+command = "pnpm test --watch"
+icon = "test-tube"
